@@ -24,7 +24,7 @@
     "tailwindcss": "^4.1.14",
     "typescript": "~5.8.3",
     "unplugin-typegpu": "https://pkg.pr.new/software-mansion/TypeGPU/unplugin-typegpu@8c861fbe901d8a1ca543b28bb91c7ae0e38d2e10",
-    "vite": "^7.1.7"
+    "vite": "^7.3.2"
   },
   "license": "MIT",
   "packageManager": "pnpm@10.17.1",
